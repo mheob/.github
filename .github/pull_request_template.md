@@ -1,15 +1,11 @@
 ## :books: Summary
 
-<!-- (Summarize the new function in a nutshell.) -->
-
-## :clipboard: Side Changes
-
-<!-- (List here all changes that do not directly belong to the main task, but have been considered.) -->
+<!-- Summarize the change in a nutshell. -->
 
 ## :bookmark: Notes
 
-<!-- Add some notable things here. -->
+<!-- Side changes, notable decisions, things a reviewer should know. -->
 
 ## :pushpin: Related Issues
 
-Resolves #
+Closes #
