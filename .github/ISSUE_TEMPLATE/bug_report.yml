@@ -8,7 +8,7 @@ body:
       value: |
         Thanks for taking the time to fill out this bug report 🤗
         Make sure there aren't any open/closed issues for this topic 😃
-        
+
   - type: textarea
     id: bug-description
     attributes:
@@ -16,7 +16,7 @@ body:
       description: Give us a brief description of what happened and what should have happened
     validations:
       required: true
-      
+
   - type: textarea
     id: steps-to-reproduce
     attributes:
@@ -35,4 +35,4 @@ body:
     attributes:
       label: Additional Information
       description: |
-        Provide any additional information such as logs, screenshots, likes, scenarios in which the bug occurs so that it facilitates resolving the issue.
+        Provide any additional information such as logs, screenshots, links, scenarios in which the bug occurs so that it facilitates resolving the issue.
